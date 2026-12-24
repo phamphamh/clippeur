@@ -1,5 +1,7 @@
 # Les hypothèses
 
+**Français** · [English](hypotheses.en.md)
+
 Une ligne par hypothèse, la plus récente en haut. La cause, le test et le seuil sont écrits AVANT de voir les résultats.
 
 | N° | Clip d'origine | Hypothèse | Test (3 clips qui gardent la cause) | Verdict et date |
@@ -17,5 +19,5 @@ Un compte français, des extraits d'interviews. À re-tester sur ton sujet : ce 
 | Un riche qui raconte une perte | Tombée, 1 sur 4. Une perte racontée plafonne entre 1 000 et 2 000. |
 | Un chiffre énorme assumé | Tombée. Ce qui prenait, c'était la phrase, pas la somme. |
 | Une histoire d'argent avec un proche | Tenue. 10 500 vues en 12 h pour la première variante. |
-| Une réplique qu'un proche ou un inconnu renvoie à la vedette | En cours, bien partie : presque tout ce qui passe 5 000 sur TikTok l'a. |
-| Le plus petit de la scène a le dernier mot | En cours. L'original : 134 000 vues en 17 h. |
+| Une réplique qu'un proche ou un inconnu renvoie à la vedette | Tenue le 24 décembre. La première variante : 134 000 vues en 17 h. |
+| Le plus petit de la scène a le dernier mot | En cours. |

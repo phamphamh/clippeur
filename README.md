@@ -1,5 +1,7 @@
 # Clippeur
 
+**Français** · [English](README.en.md)
+
 Un Claude qui choisit des moments dans des vidéos longues, monte les clips, les contrôle, les poste, lit les vues et réécrit ses règles
 le lendemain. C'est la version partageable du système derrière [Extraction 101](https://www.youtube.com/@extraction_101) :
 presque 8 millions de vues en 28 jours sur TikTok et YouTube.
@@ -20,13 +22,14 @@ Ouvre Claude Code dans ce dossier et colle :
 - `pip3 install pillow torch torchaudio` (et `librosa scipy` pour `/edit`)
 - Le modèle whisper `ggml-large-v3-turbo-q5_0.bin` ([ici](https://huggingface.co/ggerganov/whisper.cpp/tree/main)), dans `modeles-whisper/`
 - `cd montage && npm ci`
+- Le fichier de réglages : `cp .env.example .env` (la langue de tes vidéos y est déjà sur `fr`)
 - Un compte [Post for Me](https://www.postforme.dev) pour publier, et sa clé dans `.env` (copie `.env.example`)
 
 Vérifier : `python3 -m pytest -q tests`
 
 ## Ce qu'il y a dedans
 
-Les 9 skills sont dans `.claude/skills/`. Claude Code les voit tout seul quand tu l'ouvres dans ce dossier.
+Les 9 skills sont dans `.claude/skills/` en français, et dans `skills-en/` en anglais. Claude Code les voit tout seul quand tu l'ouvres dans ce dossier.
 
 | | |
 |---|---|

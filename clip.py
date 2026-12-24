@@ -20,6 +20,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 WORK = ROOT / "work"
 OUT = ROOT / "out"
+# Les réglages du fichier .env (CLIP_LANG, clés) ; une variable déjà posée dans le terminal passe devant.
+_ENV = Path(__file__).resolve().parent / ".env"
+for _l in _ENV.read_text().splitlines() if _ENV.exists() else []:
+    if "=" in _l and not _l.lstrip().startswith("#"):
+        _k, _v = _l.split("=", 1)
+        if _v.split("#")[0].strip():
+            os.environ.setdefault(_k.strip(), _v.split("#")[0].strip())
 MODEL = Path(os.environ.get(
     "WHISPER_MODEL", ROOT / "modeles-whisper/ggml-large-v3-turbo-q5_0.bin"))
 FONT = os.environ.get("CLIP_FONT", "/System/Library/Fonts/Supplemental/Arial Black.ttf")
