@@ -1,0 +1,15 @@
+.env
+work/
+out/
+modeles-whisper/
+tools/faces
+montage/node_modules/
+montage/public/media/
+auto/logs/
+auto/verrous/
+__pycache__/
+.DS_Store
+.pytest_cache/
+*.pyc
+tools/sujet
+*.beat.json

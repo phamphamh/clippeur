@@ -1,0 +1,14 @@
+[
+  {
+    "name": "exemple",
+    "start": 18.8,
+    "end": 51.0,
+    "from": "les premiers mots exacts du clip",
+    "hook": "*Le nom connu*, la situation :\n« la *réplique* »",
+    "hook_secondes": 5,
+    "secousses": false,
+    "ambiance": null,
+    "fix": {"mot mal entendu": "mot juste"},
+    "skip": [{"from": "début du radotage", "to": "là où ça reprend"}]
+  }
+]
